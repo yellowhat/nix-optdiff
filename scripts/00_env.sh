@@ -3,7 +3,7 @@
 set -euo pipefail
 
 # renovate: datasource=docker depName=nixos/nix
-NIX_VER=2.36.0
+NIX_VER=2.36.1
 
 args=(
     --name nix-optdiff
